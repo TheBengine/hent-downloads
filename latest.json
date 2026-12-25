@@ -1,0 +1,11 @@
+{
+  "version": "1.6.0",
+  "notes": "Mere præcis statusbjælke og automatiske opdateringer.",
+  "pub_date": "2026-12-25T00:23:58.128Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSckdvUFF1VHkwUjZFeHZ4bEJVem9na082YlVoU09pTmMzcW9DeHhiNmxFa0tUb21GSk5tMnpRck9YNlFtZm1jVGJSN2Y2NnE1aW5qRjN2QVJlTU1CVUhvcElpMU5HeGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU4MjM4CWZpbGU6SGVudF8xLjYuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS42LjAKU1V4V3EvdWlZYnQyL3R4UFk4cHpJY3MvY2pKV3NMUXcrRm9qSDYyMU5xTE5KQlpJenNUMldtY1Y2ZEhPeXZKNmIyakExanJZYWtINDVFMmNvMlB5RHc9PQo=",
+      "url": "https://raw.githubusercontent.com/TheBengine/hent-downloads/main/Hent_1.6.0_x64-setup.exe"
+    }
+  }
+}
